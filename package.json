@@ -17,7 +17,7 @@
     "jsonwebtoken": "^9.0.0",
     "moment": "^2.29.4",
     "momentjs": "^2.0.0",
-    "mongoose": "^5.7.11",
+    "mongoose": "^9.14.2",
     "morgan": "~1.9.1"
   }
 }
